@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_step00_metadata",
+  "source_file": "inside_enclave/Step00_OneR_metadata_Xofigo.sas",
+  "source_blob_sha": "79a97eb59206f5265fec99614b3b899f1d7dcc5d",
+  "source_commit": "ebb47a30af9847269ecfb5fb19ae00e4dc644bc6",
+  "notes": "OneRing project metadata block: sets project_key, github_release_tag, RIFType, and the run's year/month/rolling-month window, then concatenates them into RIFString. Fully self-contained (no external libname or file dependency) -- runs verbatim, only a trailing PROC PRINT-style _null_ PUT block was added to surface the resolved macro variables in the listing."
+}

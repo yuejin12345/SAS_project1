@@ -1,0 +1,8 @@
+
+product_name  cnt_bene_id  cnt_prscrbr_id  cnt_pde_id
+------------  -----------  --------------  ----------
+Ibrance                 2               1           2
+Kisqali                 3               2           3
+Xofigo                  2               1           2
+Zytiga                  3               2           3
+

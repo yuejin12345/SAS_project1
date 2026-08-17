@@ -1,0 +1,9 @@
+bene_cnt  clm_cnt  C_NVS_KISQALI_xofigo_clm
+--------  -------  ------------------------
+       7        8                         8
+bene_cnt  clm_cnt  C_NVS_KISQALI_xofigo_clm  rndrng_npi_cnt  rfr_npi_cnt
+--------  -------  ------------------------  --------------  -----------
+       4        5                         5               4            4
+bene_cnt  clm_cnt  C_nvs_kisqali_no_imp_npi  rndrng_npi_cnt  rfr_npi_cnt
+--------  -------  ------------------------  --------------  -----------
+       3        3                         3               2            0

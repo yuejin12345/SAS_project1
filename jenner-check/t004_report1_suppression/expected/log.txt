@@ -1,0 +1,48 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library INPUT assigned path=/tmp/work/r_24861ecc36c542a4b0dca5b90d321ea3/work/50fe94a6-7dd1-4abf-b9bc-86095e85b802.
+NOTE: DATA input.r1_flag
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote input.r1_flag (5 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA input.nppes
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote input.nppes (9 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+Program started at 12:00:00 PM on January 1, 2020.
+NOTE: Option MSGLEVEL changed to I.
+NOTE: PROC SQL 
+
+NOTE: Table work.C_nvs_kisqali_R1_merged_zero created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table work.C_nvs_kisqali_R1_merged_flag created.
+NOTE: PROC SQL statement used.
+NOTE: DATA work.C_nvs_kisqali_R1_merged_flag
+
+
+NOTE: Read 5 rows from work.C_nvs_kisqali_R1_merged_flag.
+NOTE: Wrote work.C_nvs_kisqali_R1_merged_flag (5 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+  memory              256.00k
+  OS Memory           110112.00k
+NOTE: PROC SQL 
+
+NOTE: Table work.C_nvs_kisqali_R1_merged_flag1 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=work.C_nvs_kisqali_R1_merged_flag1
+
+NOTE: PROC PRINT completed: 5 observations printed, 18 variables
+DURATION: 0 mins. || STARTED: January 1, 2020 12:00:00 PM || FINISHED: January 1, 2020 12:00:00 PM

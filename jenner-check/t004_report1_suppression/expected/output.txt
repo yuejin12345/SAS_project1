@@ -1,0 +1,9 @@
+
+year_id  mth_end_id   brand     rfr_npi  rndrng_npi    rfr_npi_spclty_desc  rfr_frst_nm  rfr_mid_nm  rfr_lst_nm  rndrng_npi_spclty_desc  rndrng_frst_nm  rndrng_mid_nm  rndrng_lst_nm  ind_pat_cnt  pat_cnt  adm_frst_dt  adm_lst_dt  flg_slf_rfr
+-------  ----------  ------  ----------  ----------  ---------------------  -----------  ----------  ----------  ----------------------  --------------  -------------  -------------  -----------  -------  -----------  ----------  -----------
+   2019          12  Xofigo  1234567890  1234567891  Hematology & Oncology  Alex                     Rivera      Internal Medicine       Jordan                         Lee                     25       25    01JAN2019   15DEC2019            0
+   2019          12  Xofigo  1234567892  1234567893  Urology                Sam                      Chen        Urology                 Sam                            Chen                    -6       -6    03FEB2019   20NOV2019            0
+   2020          12  Xofigo  1234567894  1234567894  Radiation Oncology     Taylor                   Brooks      Radiation Oncology      Taylor                         Brooks                  -6       -6    10MAR2020   05OCT2020            1
+   2020          12  Xofigo  1234567895  1234567896  Hematology & Oncology  Casey                    Morgan      Family Medicine         Riley                          Park                    42       42    01APR2020   30SEP2020            0
+   2021           5  Xofigo  1234567897  1234567898  Medical Oncology       Drew                     Sanders     Medical Oncology        Drew                           Sanders                 12       12    01MAY2021   01MAY2021            0
+

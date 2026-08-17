@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_vrdc_qa_counts",
+  "source_file": "inside_enclave/vrdc_QA.sas",
+  "source_blob_sha": "c09266234f7f178a4f108f892d802286926cc56d",
+  "source_commit": "ebb47a30af9847269ecfb5fb19ae00e4dc644bc6",
+  "notes": "vrdc_QA.sas is a long chain (~30) of near-identical PROC SQL summary-count QA checks, one per intermediate pipeline table, used to sanity-check beneficiary/claim counts at each pipeline stage. This bundle keeps three representative checks (including the explicit-vs-implicit-referring-NPI null split used ahead of Step60's implicit-referral logic) unmodified in shape, run against one bundled mock claims table with the real column shape (BENE_ID, xofigo_CLM_ID, rndrng_npi, exp_rfr_npi) instead of the enclave-only &SHARED_LIBRARY. library."
+}

@@ -1,0 +1,18 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library INPUT assigned path=/tmp/work/r_bfaccb0a81724672be826eabf42fc583/work/f2248788-1efc-483f-96a5-89635124c846.
+NOTE: DATA input.pde_stack
+
+NOTE: Processing inline DATALINES (11 lines)
+
+NOTE: Read 11 rows from DATALINES.
+NOTE: Wrote input.pde_stack (11 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table work.NVS_KISQALI_COUNTS_GROUP created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=work.NVS_KISQALI_COUNTS_GROUP
+
+NOTE: PROC PRINT completed: 4 observations printed, 4 variables
