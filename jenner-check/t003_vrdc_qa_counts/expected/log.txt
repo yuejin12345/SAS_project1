@@ -1,0 +1,23 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library INPUT assigned path=/tmp/work/r_f5a27d500c3c457bab3d4e45e1e29d9c/work/7102c0e6-bc3e-4511-a18c-54f53d6b769e.
+NOTE: DATA input.c_nvs_kisqali_xofigo_clm
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote input.c_nvs_kisqali_xofigo_clm (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+Program started at 12:00:00 PM on January 1, 2020.
+NOTE: Option MSGLEVEL changed to I.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+DURATION: 0 mins. || STARTED: January 1, 2020 12:00:00 PM || FINISHED: January 1, 2020 12:00:00 PM

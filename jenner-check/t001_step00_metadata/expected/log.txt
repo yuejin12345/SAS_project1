@@ -1,0 +1,12 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA _null_
+
+project_key=nvs_kisqali
+github_release_tag=v0.0.1
+RIFType=MT
+run_last_year=21 | run_last_month=5 | run_rolling_month=41
+RIFString=MT21R41_5
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

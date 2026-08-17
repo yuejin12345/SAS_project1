@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-17T09:00:53Z",
+  "_captured_run_id": "r_f5a27d500c3c457bab3d4e45e1e29d9c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA input.c_nvs_kisqali_xofigo_clm",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_presales_ndc_classification",
+  "source_file": "inside_enclave/Presales_counts_NVS_KISQALI.sas",
+  "source_blob_sha": "4b3c5c9e1d11c65c5a00f7424a271a3ca8f55016",
+  "source_commit": "ebb47a30af9847269ecfb5fb19ae00e4dc644bc6",
+  "notes": "PROC SQL CASE WHEN classification of NDC (National Drug Code) product_srvc_id values into oncology drug product names (Kisqali, Xofigo, Ibrance, Zytiga, etc.), then GROUP BY product_name with COUNT DISTINCT over beneficiary/prescriber/PDE ids. The full CASE WHEN NDC lookup and the GROUP BY/COUNT logic are unmodified; only the source table (SH027654.X_PDE_DEFAULT_STACK_20, an enclave-only Part D Event stack) is redirected to a small bundled mock table with the same column shape, seeded with a sample of the real NDC codes plus one non-matching code so the unmatched branch is exercised too. Added a trailing PROC PRINT to surface the grouped counts."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_report1_suppression",
+  "source_file": "inside_enclave/Step60_Report1_ind.sas",
+  "source_blob_sha": "bc9d5fc3d29143c61aeb146a3444da818be99a1f",
+  "source_commit": "ebb47a30af9847269ecfb5fb19ae00e4dc644bc6",
+  "notes": "Report-1 build chain from Step60_Report1_ind.sas: small-cell suppression (patient counts under 11 are flagged -6, a common CMS/real-world-data privacy convention), NPI string-to-int conversion, a year-based month-end override, an NPPES specialty/name lookup join on both the referring and rendering NPI, and a self-referral flag (rfr_npi = rndrng_npi). All CASE WHEN / join logic is unmodified; only the enclave tables (&perm_lib.., &SHARED_LIBRARY..) are redirected to two small bundled mock tables (input.r1_flag, input.nppes) with matching column shapes and patient counts chosen to straddle the suppression threshold. Added a trailing PROC PRINT to surface the final report rows."
+}
